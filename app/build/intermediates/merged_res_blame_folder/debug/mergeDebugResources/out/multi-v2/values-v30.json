@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.task1module6.app-mergeDebugResources-58:/values-v30/values-v30.xml",
+            "outputFile": "com.example.task1module6.app-mergeDebugResources-59:/values-v30/values-v30.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\4eee2be16bbebed5b09f40b8bb40a3fb\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\8caea3befdee14fcdf6b630f0d3aeb53\\transformed\\jetified-material3-release\\res\\values-v30\\values-v30.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

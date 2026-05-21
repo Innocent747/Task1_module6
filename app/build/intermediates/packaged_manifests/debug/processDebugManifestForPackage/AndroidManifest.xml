@@ -24,6 +24,7 @@
         android:extractNativeLibs="false"
         android:label="Фотокаталог"
         android:supportsRtl="true"
+        android:testOnly="true"
         android:theme="@style/Theme.Task1module6" >
         <activity
             android:name="com.example.task1module6.MainActivity"

@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.task1module6.app-mergeDebugResources-58:/values-v21/values-v21.xml",
+            "outputFile": "com.example.task1module6.app-mergeDebugResources-59:/values-v21/values-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\1211ebc7bb1076e49aab88612f355fa8\\transformed\\core-1.15.0\\res\\values-v21\\values-v21.xml",
+                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\a9465487caa85a5edca5e187063bc946\\transformed\\core-1.15.0\\res\\values-v21\\values-v21.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,13",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4",

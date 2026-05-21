@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.task1module6.app-mergeDebugResources-58:/values-vi/values-vi.xml",
+            "outputFile": "com.example.task1module6.app-mergeDebugResources-59:/values-vi/values-vi.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\1211ebc7bb1076e49aab88612f355fa8\\transformed\\core-1.15.0\\res\\values-vi\\values-vi.xml",
+                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\a9465487caa85a5edca5e187063bc946\\transformed\\core-1.15.0\\res\\values-vi\\values-vi.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -21,7 +21,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\61d394d1bed61dbe83f38172245b75f7\\transformed\\ui-release\\res\\values-vi\\values-vi.xml",
+                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\c261326d895fede2e1f7e3953e3d7f3a\\transformed\\jetified-ui-release\\res\\values-vi\\values-vi.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -38,7 +38,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\4eee2be16bbebed5b09f40b8bb40a3fb\\transformed\\material3-release\\res\\values-vi\\values-vi.xml",
+                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\8caea3befdee14fcdf6b630f0d3aeb53\\transformed\\jetified-material3-release\\res\\values-vi\\values-vi.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -55,7 +55,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\48cec5cd6fa4292ca4ffa1adcebc1181\\transformed\\foundation-release\\res\\values-vi\\values-vi.xml",
+                    "source": "C:\\Users\\egorl\\.gradle\\caches\\8.9\\transforms\\ca7ee2c8297b4effe21a3165a3ad34ae\\transformed\\jetified-foundation-release\\res\\values-vi\\values-vi.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
