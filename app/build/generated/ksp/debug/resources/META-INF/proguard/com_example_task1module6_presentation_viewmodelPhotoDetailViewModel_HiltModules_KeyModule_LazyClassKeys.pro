@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.example.task1module6.presentation.viewmodel.PhotoDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.example.task1module6.presentation.viewmodel.PhotoDetailViewModel
